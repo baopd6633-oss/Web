@@ -29,3 +29,9 @@
 
 .DS_Store
 *.log
+
+# Sign AI-01: không commit dữ liệu thô và trọng số nặng
+Modules/Sign/AI/Extraction/dataset/*.pdf
+Modules/Sign/AI/Extraction/dataset/*.docx
+Modules/Sign/AI/Extraction/checkpoints/*
+!Modules/Sign/AI/Extraction/checkpoints/.gitkeep
